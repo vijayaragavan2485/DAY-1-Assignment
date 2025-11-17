@@ -1,0 +1,24 @@
+1. Explain your understanding about Java ?
+Java is a widely used, high-level, object-oriented programming language .
+2 .What is the importance of main method in Java?
+The main method in Java is essential because it serves as the entry point for program execution.
+When you run a Java application, the Java Virtual Machine (JVM) specifically looks for a method with the signature 
+public static void main(String[] args) to begin executing your code. 
+3.Write a program to print student details ?
+package automation;
+public class student {
+	public static void main(String[] args) {
+		int studentId = 105;
+        String name = "Chris Evans";
+        String course = "Mathematics";
+        System.out.println("--- Student Details Summary ---");
+        System.out.println("-----------------------------");
+        System.out.println("ID: " + studentId);
+        System.out.println("Name: " + name);
+        System.out.println("Course: " + course);
+        System.out.println("-----------------------------");
+    }
+		
+	}
+4 . How to Run a program in Eclipse IDE?
+This process works for any Java file that contains the required public static void main(String[] args) method
